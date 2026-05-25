@@ -1,0 +1,183 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ColorConsoleTest/1.0.0": {
+        "dependencies": {
+          "ConsoleRGBColors": "1.0.2",
+          "Haukcode.ArtNet": "3.0.88",
+          "System.Drawing.Common": "10.0.8"
+        },
+        "runtime": {
+          "ColorConsoleTest.dll": {}
+        }
+      },
+      "ConsoleRGBColors/1.0.2": {
+        "runtime": {
+          "lib/net5.0/ConsoleRGBColors.dll": {
+            "assemblyVersion": "1.0.2.0",
+            "fileVersion": "1.0.2.0"
+          }
+        }
+      },
+      "Haukcode.ArtNet/3.0.88": {
+        "dependencies": {
+          "Haukcode.HighPerfComm": "1.0.32",
+          "Haukcode.Network": "1.0.27"
+        },
+        "runtime": {
+          "lib/net9.0/Haukcode.ArtNet.Package.dll": {
+            "assemblyVersion": "3.0.88.0",
+            "fileVersion": "3.0.88.0"
+          },
+          "lib/net9.0/Haukcode.ArtNet.Rdm.dll": {
+            "assemblyVersion": "3.0.88.0",
+            "fileVersion": "3.0.88.0"
+          },
+          "lib/net9.0/Haukcode.ArtNet.dll": {
+            "assemblyVersion": "1.0.18.0",
+            "fileVersion": "1.0.18.0"
+          }
+        }
+      },
+      "Haukcode.HighPerfComm/1.0.32": {
+        "dependencies": {
+          "HdrHistogram": "2.5.0",
+          "System.Reactive": "6.1.0"
+        },
+        "runtime": {
+          "lib/net9.0/Haukcode.HighPerfComm.dll": {
+            "assemblyVersion": "1.0.32.0",
+            "fileVersion": "1.0.32.0"
+          }
+        }
+      },
+      "Haukcode.Network/1.0.27": {
+        "runtime": {
+          "lib/netstandard2.1/Haukcode.Network.dll": {
+            "assemblyVersion": "1.0.27.0",
+            "fileVersion": "1.0.27.0"
+          }
+        }
+      },
+      "HdrHistogram/2.5.0": {
+        "runtime": {
+          "lib/netstandard1.3/HdrHistogram.dll": {
+            "assemblyVersion": "2.5.0.0",
+            "fileVersion": "2.5.0.0"
+          }
+        }
+      },
+      "Microsoft.Win32.SystemEvents/10.0.8": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Win32.SystemEvents.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/Microsoft.Win32.SystemEvents.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019"
+          }
+        }
+      },
+      "System.Drawing.Common/10.0.8": {
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019"
+          },
+          "lib/net10.0/System.Private.Windows.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019"
+          },
+          "lib/net10.0/System.Private.Windows.GdiPlus.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019"
+          }
+        }
+      },
+      "System.Reactive/6.1.0": {
+        "runtime": {
+          "lib/net6.0/System.Reactive.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.62682"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ColorConsoleTest/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ConsoleRGBColors/1.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-031D0xiqpql5p7kPNBnFtEgFywvdHHHi/ghWCjz27DIk+FyI7YpMBhjxJTWTZhHXN3LD6TJXZlhbiHwJ59oPJQ==",
+      "path": "consolergbcolors/1.0.2",
+      "hashPath": "consolergbcolors.1.0.2.nupkg.sha512"
+    },
+    "Haukcode.ArtNet/3.0.88": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yD8/Ik6YAvqx9QEFi8b9sxabWKlOtTOaCG6zsWPbvwLgPrVfSbNWI0JQonojpMacBsdpBQy/QAH8r8ZWspRfWA==",
+      "path": "haukcode.artnet/3.0.88",
+      "hashPath": "haukcode.artnet.3.0.88.nupkg.sha512"
+    },
+    "Haukcode.HighPerfComm/1.0.32": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZWvScqJpIhE3+MGIeRJX73gi6sJgC3HQ/hRmNXAPayDCevyYZz7H5nWbDFKPvGqzog8rnXb99KxQkDrkn+qivA==",
+      "path": "haukcode.highperfcomm/1.0.32",
+      "hashPath": "haukcode.highperfcomm.1.0.32.nupkg.sha512"
+    },
+    "Haukcode.Network/1.0.27": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Vr6NSrXVrxvHSM0Rg22Nz4e8kigl7Iy0kLwVSRUdWxNKTqZuVSqXbqMmKBSfEBWzXHjE7i2l0nrg49OjlcV+rg==",
+      "path": "haukcode.network/1.0.27",
+      "hashPath": "haukcode.network.1.0.27.nupkg.sha512"
+    },
+    "HdrHistogram/2.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RE1wG9tbQJDnfgKnBYiR8DNIPC3a9oZeUqDOQmpxcH/xBOqU7T6R20YVndKtk6STglQyGaZCRnWue8WcAo87OA==",
+      "path": "hdrhistogram/2.5.0",
+      "hashPath": "hdrhistogram.2.5.0.nupkg.sha512"
+    },
+    "Microsoft.Win32.SystemEvents/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-J9+VT0lkrA7wW38CGxO2sZd+iH9C0qzioMi/2ztpT32WOVr+04uNqFIrxisTRf+mvtXLtdqcio1AoS0vfAVLLQ==",
+      "path": "microsoft.win32.systemevents/10.0.8",
+      "hashPath": "microsoft.win32.systemevents.10.0.8.nupkg.sha512"
+    },
+    "System.Drawing.Common/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LCISd6JAF80vsy9L6wuetZeOMR3FH+SwKovw5Zl0Nov9pB9ZOiCSqvOfMzooypPItQLv0mGfEePjJ1nCCQztNw==",
+      "path": "system.drawing.common/10.0.8",
+      "hashPath": "system.drawing.common.10.0.8.nupkg.sha512"
+    },
+    "System.Reactive/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-M5cCC1ZMkZr9jbSQGTHnVkb5TDN67qWCV7AP8TAHdGkvDlu0puT5NzemESNn9+HkYIDpWpocP68/i+/ame2/2w==",
+      "path": "system.reactive/6.1.0",
+      "hashPath": "system.reactive.6.1.0.nupkg.sha512"
+    }
+  }
+}

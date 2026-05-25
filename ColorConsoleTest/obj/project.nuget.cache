@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "eUZ7ur4gORg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\maxgr\\OneDrive\\Desktop\\ColorConsole\\ColorConsoleTest\\ColorConsoleTest\\ColorConsoleTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\maxgr\\.nuget\\packages\\consolergbcolors\\1.0.2\\consolergbcolors.1.0.2.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\haukcode.artnet\\3.0.88\\haukcode.artnet.3.0.88.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\haukcode.highperfcomm\\1.0.32\\haukcode.highperfcomm.1.0.32.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\haukcode.network\\1.0.27\\haukcode.network.1.0.27.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\hdrhistogram\\2.5.0\\hdrhistogram.2.5.0.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.8\\microsoft.win32.systemevents.10.0.8.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\system.drawing.common\\10.0.8\\system.drawing.common.10.0.8.nupkg.sha512",
+    "C:\\Users\\maxgr\\.nuget\\packages\\system.reactive\\6.1.0\\system.reactive.6.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
