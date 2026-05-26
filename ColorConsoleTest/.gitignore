@@ -1,0 +1,115 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docview
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.nuget/
+
+# dotnet
+project.lock.json
+.dotnet/
+.tools/
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*/
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# Publish
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+# Misc
+*.pidb
+*.svclog
+*.scc
+_Chutzpah*
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.VC.opendb
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.e2e
+$tf/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ASP.NET / Web
+wwwroot/
+node_modules/
+bower_components/
+bundleconfig.json
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Entity Framework
+*.mdf
+*.ldf
+*.ndf
+Migrations/
+
+# Azure
+csx/
+*.build.csdef
+
+# Secrets / Config (sensible Daten nie einchecken)
+*.pfx
+*.p12
+secrets.json
+local.settings.json
+.env
+.env.*
