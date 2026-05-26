@@ -7,11 +7,19 @@
 //   - Zeile Y=0: Config-Zeile (Metadaten)
 //   - Zeile Y=1..N: Frame 1..N (je 120 LEDs)
 //
+// BMP Config-Zeile (Y=0) — Pixel-Bedeutung:
+//
+// Pixel 0: G-Byte = FrameCount Low,  R-Byte = FrameCount High  (16-bit)
+// Pixel 1: R-Byte = FPS
+// Pixel 2: R-Byte = Loop  (0 = aus, 1 = an)
+// Pixel 3: R-Byte = Format-Version  (aktuell immer 1)
+// Pixel 4–119: reserviert (0, 0, 0)
+//
 // ╔══════════════════════════════════════════════════════════════════════════╗
 // ║  PLATTFORM-WAHL — hier einmalig umschalten                             ║
 // ║                                                                        ║
 // ║  Windows:  USE_SYSTEM_DRAWING  aktiv lassen (Standard)                ║
-// ║  Linux/Pi: USE_SYSTEM_DRAWING  auskommentieren                        ║
+// ║  Linux:    USE_SYSTEM_DRAWING  auskommentieren                        ║
 // ║            USE_IMAGE_SHARP     einkommentieren                        ║
 // ║            + einmalig: dotnet add package SixLabors.ImageSharp        ║
 // ╚══════════════════════════════════════════════════════════════════════════╝
@@ -197,7 +205,7 @@ public static class BmpParser
 #endif
 
     // ════════════════════════════════════════════════════════════════════════
-    // VARIANTE B — ImageSharp  (Linux / Raspberry Pi)
+    // VARIANTE B — ImageSharp  (Linux)
     // ════════════════════════════════════════════════════════════════════════
 #if USE_IMAGE_SHARP
 

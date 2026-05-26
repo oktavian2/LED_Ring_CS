@@ -1,11 +1,9 @@
 ﻿// Program.cs
-// Entry Point des DCS LED Clock Controllers.
-//
 // ╔══════════════════════════════════════════════════════════════════╗
-// ║  DEBUG-MODUS — hier umschalten                                  ║
-// ║                                                                 ║
-// ║  true  → Konsolen-Debug: Keypresses, CAirclock Konsolenoutput  ║
-// ║  false → Produktiv: WebSocket + ArtNet aktiv                   ║
+// ║  DEBUG-MODUS — hier umschalten                                   ║
+// ║                                                                  ║
+// ║  true  → Konsolen-Debug: Keypresses, CAirclock Konsolenoutput    ║
+// ║  false → Produktiv: WebSocket + ArtNet aktiv                     ║
 // ╚══════════════════════════════════════════════════════════════════╝
 
 using ColorConsoleTest;
@@ -19,10 +17,6 @@ const string WS_URL = "http://localhost:8765/";
 const string LOCAL_IP = "127.0.0.1";   // ← eigene IP eintragen
 const string SUBNET_MASK = "255.255.255.0";
 const ushort ART_UNIVERSE = 1;
-
-// Raspberry Pi:
-// const string WS_URL   = "http://0.0.0.0:8765/";
-// const string LOCAL_IP = "192.168.1.42";
 
 // ── CAirclock + MainLoop aufbauen ────────────────────────────────────────────
 
@@ -39,9 +33,8 @@ mainLoop.OnStatusChanged += status =>
                       $"{status.Fps} FPS  Loop={status.Loop}");
 };
 
-// ════════════════════════════════════════════════════════════════════════════
-// DEBUG-MODUS — Keypresses, CAirclock als Konsolenoutput
-// ════════════════════════════════════════════════════════════════════════════
+// DEBUG-MODUS
+
 
 if (DEBUG_MODE)
 {
@@ -120,9 +113,7 @@ if (DEBUG_MODE)
     }
 }
 
-// ════════════════════════════════════════════════════════════════════════════
-// PRODUKTIV-MODUS — WebSocket + ArtNet + CAirclock
-// ════════════════════════════════════════════════════════════════════════════
+// PRODUKTIV-MODUS
 
 else
 {
@@ -198,15 +189,15 @@ static LedFrame BuildTestFrame() => new LedFrame
 static void PrintDebugHeader()
 {
     Console.WriteLine("╔══════════════════════════════════════════════════╗");
-    Console.WriteLine("║   DCS LED Clock — DEBUG MODUS                   ║");
+    Console.WriteLine("║   DCS LED Clock — DEBUG MODUS                    ║");
     Console.WriteLine("╠══════════════════════════════════════════════════╣");
-    Console.WriteLine("║  P      → Play                                  ║");
-    Console.WriteLine("║  U      → Pause (Resume mit P)                  ║");
-    Console.WriteLine("║  S      → Stop                                  ║");
-    Console.WriteLine("║  F      → Testframe (Outer=Rot, Inner=Blau)     ║");
-    Console.WriteLine("║  M      → BMP Metadaten anzeigen                ║");
-    Console.WriteLine("║  1/2/3  → Frame 1/2/3 direkt ausgeben           ║");
-    Console.WriteLine("║  Q/ESC  → Beenden                               ║");
+    Console.WriteLine("║  P      → Play                                   ║");
+    Console.WriteLine("║  U      → Pause (Resume mit P)                   ║");
+    Console.WriteLine("║  S      → Stop                                   ║");
+    Console.WriteLine("║  F      → Testframe (Outer=Rot, Inner=Blau)      ║");
+    Console.WriteLine("║  M      → BMP Metadaten anzeigen                 ║");
+    Console.WriteLine("║  1/2/3  → Frame 1/2/3 direkt ausgeben            ║");
+    Console.WriteLine("║  Q/ESC  → Beenden                                ║");
     Console.WriteLine("╚══════════════════════════════════════════════════╝");
     Console.WriteLine();
 }
@@ -214,7 +205,7 @@ static void PrintDebugHeader()
 static void PrintProductiveHeader(string wsUrl, string localIp, ushort universe)
 {
     Console.WriteLine("╔══════════════════════════════════════════════════╗");
-    Console.WriteLine("║   DCS LED Clock Controller                      ║");
+    Console.WriteLine("║   DCS LED Clock Controller                       ║");
     Console.WriteLine("╚══════════════════════════════════════════════════╝");
     Console.WriteLine($"WebSocket : {wsUrl}");
     Console.WriteLine($"ArtNet    : Universe {universe} auf {localIp}");

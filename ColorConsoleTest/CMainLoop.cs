@@ -7,11 +7,6 @@
 //   - Loop-Verhalten aus BMP-Metadaten übernehmen
 //   - Pro Tick: aktuellen LedFrame nach außen liefern (via Callback/Event)
 //   - Direktes Setzen eines einzelnen Frames (für UI-Live-Vorschau)
-//
-// Was MainLoop NICHT macht:
-//   - Hardware ansteuern  → das macht LedOutput
-//   - WebSocket lesen     → das macht WebSocketServer
-//   - BMP parsen          → das macht BmpParser
 
 namespace LEDClock;
 

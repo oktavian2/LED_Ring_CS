@@ -27,3 +27,4 @@ C:\Users\maxgr\OneDrive\Desktop\ColorConsole\ColorConsoleTest\ColorConsoleTest\b
 C:\Users\maxgr\OneDrive\Desktop\ColorConsole\ColorConsoleTest\ColorConsoleTest\bin\Debug\net10.0\Haukcode.Network.dll
 C:\Users\maxgr\OneDrive\Desktop\ColorConsole\ColorConsoleTest\ColorConsoleTest\bin\Debug\net10.0\HdrHistogram.dll
 C:\Users\maxgr\OneDrive\Desktop\ColorConsole\ColorConsoleTest\ColorConsoleTest\bin\Debug\net10.0\System.Reactive.dll
+C:\Users\maxgr\OneDrive\Desktop\ColorConsole\ColorConsoleTest\ColorConsoleTest\obj\Debug\net10.0\ColorConsoleTest.sourcelink.json

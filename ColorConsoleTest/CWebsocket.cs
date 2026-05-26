@@ -2,7 +2,7 @@
 // Empfängt JSON-Befehle von Node-RED und leitet sie an MainLoop / ArtNetReceiver weiter.
 // Sendet Status-Updates (ack, status, mode, error) zurück an Node-RED.
 //
-// Eingehendes Format (von SKYYR UI-Komponente):
+// Eingehendes Format von JSON Objekten
 //   {
 //     "UIType": "UiJsonObject",
 //     "Name":   "MyData",
@@ -45,7 +45,7 @@ public class WebSocketServer
     private readonly ArtNetReceiver _artNetReceiver;
 
     private HttpListener? _listener;
-    private WebSocket? _socket;    // aktuelle Verbindung (eine zur Zeit)
+    private WebSocket? _socket;    // aktuelle Verbindung
     private CancellationTokenSource _cts = new();
 
     // JSON-Optionen: camelCase, Enums als String
@@ -188,7 +188,7 @@ public class WebSocketServer
 
     private static LedCommand ParseCommand(string raw)
     {
-        // Schritt 1: Äußeren SKYYR-Wrapper parsen
+        // Schritt 1: Äußeren Wrapper parsen
         var wrapper = JsonSerializer.Deserialize<UiJsonWrapper>(raw, _jsonOpts)
             ?? throw new InvalidDataException("JSON konnte nicht deserialisiert werden.");
 
@@ -373,7 +373,7 @@ public class WebSocketServer
 
 // ── Datenklassen für JSON-Deserialisierung ───────────────────────────────────
 
-/// <summary>Äußerer SKYYR UI-Wrapper.</summary>
+/// <summary>Äußerer UI-Wrapper.</summary>
 internal record UiJsonWrapper(
     string UIType,
     string Name,
